@@ -1,4 +1,4 @@
-# "Can you send an explanation on why and information on licensing and type of API for the following question:
+##  "Can you send an explanation on why and information on licensing and type of API for the following question:
  
 ## What is the best way to get an address from a GPS location?  The search term for this is better known as reverse geocoding."
 
@@ -8,7 +8,7 @@
 [https://developers.google.com/maps/documentation/javascript/geocoding#ReverseGeocoding](https://developers.google.com/maps/documentation/javascript/geocoding#ReverseGeocoding)
 
 ***
-## Alternatives 
+### Alternatives 
 1. Google Maps and Google Places APIs
 1. Open Streetmap
 
@@ -41,13 +41,13 @@ Note that the client-side service offers Unlimited requests per second, per proj
 3. Data Completeness
 One independent GIS expert told me that commercial applications usually use Google, as their competitors across Europe, including OSM lack coverage on postcodes and other identifiers.  
 
-## Case Against
+### Case Against
 
-### 1. Functionality
+1. Functionality
 
 Open Streetmap powers the display on the Reusing Dublin app and website used by the Peter McVerry trust.  This shows a different interface with the streetnumbers visible for the user to select and drilldown on the details.  I could not create a similar interface using the Google APIs, but this is not something I'm familar with.  
 
-### 2. Supporting Open Source 
+2. Supporting Open Source 
 Open Source rather than a proprietary solution may bring benefits to the community and the industry
 
 Documentation
