@@ -70,6 +70,13 @@ Note that this and other examples I found in the local area show COUNTY and not 
 3. OSM nominatim reverse geocode tool
 https://wiki.openstreetmap.org/wiki/Nominatim
 
+[https://nominatim.openstreetmap.org/details.php?place_id=89675873](https://nominatim.openstreetmap.org/details.php?place_id=89675873)
+Same address at 126 Upper Glenageary Road, Dun Laoghaire, County Dublin
+
+[https://nominatim.openstreetmap.org/details.php?place_id=89675873&format=html&daddressdetails=1](https://nominatim.openstreetmap.org/details.php?place_id=89675873&format=html&daddressdetails=1)
+
+[https://nominatim.openstreetmap.org/details.php?place_id=89675873&format=json&addressdetails=1  Others](https://nominatim.openstreetmap.org/details.php?place_id=89675873&format=json&addressdetails=1  Others)
+
 https://spaceengagers.org/#projects
 
 http://www.reusingdublin.ie/#how
