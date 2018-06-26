@@ -1,5 +1,4 @@
-##  "Can you send an explanation on why and information on licensing and type of API for the following question:
- 
+
 ## What is the best way to get an address from a GPS location?  The search term for this is better known as reverse geocoding."
 
 ***
